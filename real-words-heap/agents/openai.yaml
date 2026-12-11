@@ -1,0 +1,4 @@
+interface:
+  display_name: "Real Words Heap"
+  short_description: "Binary heaps of real English words."
+  default_prompt: "Use $real-words-heap to insert real English words into a binary heap and print the tree plus array after each sift."
